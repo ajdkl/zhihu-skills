@@ -30,6 +30,8 @@ git clone https://github.com/ajdkl/zhihu-skills.git
 
 也可以把 `skills/ai-research-acceptance/prompts/portable-prompt.md` 的内容复制到任意 AI 聊天框。
 
+在线一页提示卡：https://ajdkl.github.io/zhihu-skills/
+
 ## 兼容性
 
 仓库是纯 Markdown 和模板，不依赖特定 Agent。任何能读取文件或 URL、并能执行多步指令的 Agent 都可以加载；不同客户端的 Skill 安装方式可能不同，无法自动安装时直接用一页提示卡。

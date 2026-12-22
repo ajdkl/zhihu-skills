@@ -39,6 +39,8 @@ git clone https://github.com/ajdkl/zhihu-skills.git
 
 也可直接打开 `docs/index.html`（一页提示卡网页版），复制提示词后粘贴到任意 AI。
 
+在线一页提示卡：https://ajdkl.github.io/zhihu-skills/
+
 ## 它适合谁
 
 - 需要把 AI 输出用于公开内容、内部汇报或采购决策的人；
