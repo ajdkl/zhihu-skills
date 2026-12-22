@@ -69,4 +69,4 @@ git clone https://github.com/ajdkl/zhihu-skills.git
 - 变更记录：`CHANGELOG.md`
 - 许可证：MIT
 - 反馈：GitHub Issues
-- Gitee 镜像：见仓库根目录 `docs/gitee-mirror.md`
+- Gitee 镜像：https://gitee.com/zhou-zhifeng-study/zhihu-skills

@@ -1,11 +1,11 @@
 # Gitee 镜像说明
 
 主仓库：GitHub `zhihu-skills`（source of truth）  
-镜像仓库：Gitee（供访问 GitHub 不便的用户下载）
+镜像仓库：Gitee `https://gitee.com/zhou-zhifeng-study/zhihu-skills`
 
 ## 首次创建
 
-1. 在 Gitee 新建公开仓库 `zhihu-skills`，不要初始化 README；
+1. 在 Gitee 新建公开仓库 `zhihu-skills`，不要初始化 README（已创建：https://gitee.com/zhou-zhifeng-study/zhihu-skills）；
 2. 在本地仓库添加 remote：
 
 ```bash
