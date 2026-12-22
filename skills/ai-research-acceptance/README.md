@@ -1,4 +1,4 @@
-# AI研究验收 Skill
+﻿# AI研究验收 Skill
 
 把“AI 查资料”变成“可复查的研究”。不用读长文，不用跨文档：回答 5 个问题，拿到一页结果。
 
@@ -28,7 +28,7 @@ Agent 会读取 `skills/ai-research-acceptance/SKILL.md`，并按它的安装方
 ### 方式 B：手动安装
 
 ```bash
-git clone https://github.com/<your-name>/zhihu-skills.git
+git clone https://github.com/ajdkl/zhihu-skills.git
 ```
 
 把 `skills/ai-research-acceptance` 文件夹放进你所用 Agent 的 skills 目录。

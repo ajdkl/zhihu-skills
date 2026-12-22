@@ -1,4 +1,4 @@
-# 知乎工作流技能库
+﻿# 知乎工作流技能库
 
 一组可安装的 AI Skills，用于知乎内容生产与研究。每个 Skill 独立，但共用这个仓库；不按文章拆仓。
 
@@ -14,12 +14,12 @@
 
 把下面这句话发给你的 Agent，并把仓库地址替换成本仓库地址：
 
-> 请从这个仓库安装 `ai-research-acceptance` Skill：`https://github.com/<your-name>/zhihu-skills`。读取 `skills/ai-research-acceptance/SKILL.md`，如果支持安装就装到 skills 目录；不支持就直接在当前会话按它工作。
+> 请从这个仓库安装 `ai-research-acceptance` Skill：`https://github.com/ajdkl/zhihu-skills`。读取 `skills/ai-research-acceptance/SKILL.md`，如果支持安装就装到 skills 目录；不支持就直接在当前会话按它工作。
 
 ### 方式 B：手动安装
 
 ```bash
-git clone https://github.com/<your-name>/zhihu-skills.git
+git clone https://github.com/ajdkl/zhihu-skills.git
 ```
 
 把 `skills/ai-research-acceptance/` 整个文件夹放进你所用 Agent 的 skills 目录。

@@ -1,6 +1,6 @@
-请安装「AI研究验收」Skill。
+﻿请安装「AI研究验收」Skill。
 
-仓库地址：`https://github.com/<your-name>/zhihu-skills`
+仓库地址：`https://github.com/ajdkl/zhihu-skills`
 Skill 子目录：`skills/ai-research-acceptance/`
 
 请按以下步骤处理：
