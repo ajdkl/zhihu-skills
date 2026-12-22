@@ -1,6 +1,6 @@
 # Gitee 镜像说明
 
-主仓库：GitHub `zhihu-skills`（source of truth）  
+主仓库：GitHub `https://github.com/ajdkl/zhihu-skills`（source of truth）  
 镜像仓库：Gitee `https://gitee.com/zhou-zhifeng-study/zhihu-skills`
 
 ## 首次创建

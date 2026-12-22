@@ -12,7 +12,7 @@
 
 ### 方式 A：让 Agent 安装（推荐）
 
-把下面这句话发给你的 Agent，并把仓库地址替换成本仓库地址：
+把下面这句话发给你的 Agent：
 
 > 请从这个仓库安装 `ai-research-acceptance` Skill：`https://github.com/ajdkl/zhihu-skills`。读取 `skills/ai-research-acceptance/SKILL.md`，如果支持安装就装到 skills 目录；不支持就直接在当前会话按它工作。
 
